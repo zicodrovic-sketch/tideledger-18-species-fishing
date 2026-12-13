@@ -1,0 +1,14 @@
+/* style.css — the page is a frame, the canvas is the harbour. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0d2a3d; }
+body {
+  min-height: 100vh; display: grid; place-items: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#stage { width: min(1280px, 100vw); }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 1280 / 800;
+  border-radius: 10px; box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  cursor: crosshair; touch-action: none; user-select: none;
+}
+#fallback { color: #a9cede; text-align: center; font-size: 14px; margin: 10px 16px 18px; }
